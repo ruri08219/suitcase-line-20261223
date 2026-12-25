@@ -13,20 +13,22 @@ immediately; (3) deadpan, tired voice, no winking, no stage
 directions; (4) compact and clean; (5) avoids generic travel
 complaints with no twist and lines that need context.
 
-Chosen (75 chars):
-"I hauled your just-in-case shoes 4,000 miles, unworn, to
+Chosen (76 chars):
+"I dragged your just-in-case shoes 4,000 miles, unworn, to
 face a hotel wall."
 Angle: the modal field is unopened-by-the-door, damp swimsuit,
 sat-on-to-close, and souvenir weight. This takes the other
 universal overpacking scene -- the just-in-case shoes that
 travelled thousands of miles and were never worn -- and gives
-them the suitcase's deadpan verdict: all that hauling, for a
+them the suitcase's deadpan verdict: all that dragging, for a
 hotel wall. Specific number, specific object, punch in the
 last three words. Submit-turn revisions: "unworn" names the
-grievance outright instead of implying it, and "face"
-replaces "stare at" -- the shoes never even got turned
-toward anything worth seeing, one syllable shorter and
-colder for it.
+grievance outright instead of implying it, "face" replaces
+"stare at" -- the shoes never even got turned toward
+anything worth seeing, one syllable shorter and colder --
+and "dragged" replaces "hauled": a suitcase is dragged
+through airports on tired wheels, and the verb itself
+sounds exhausted before the verdict lands.
 
 Runner-up (78 chars):
 "Pack the fridge magnets first next time; I am done being
@@ -41,7 +43,7 @@ import os
 import stat
 
 LINE = (
-    "I hauled your just-in-case shoes 4,000 miles, unworn, "
+    "I dragged your just-in-case shoes 4,000 miles, unworn, "
     "to face a hotel wall."
 )
 
