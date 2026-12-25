@@ -28,7 +28,11 @@ grievance outright instead of implying it, "face" replaces
 anything worth seeing, one syllable shorter and colder --
 and "dragged" replaces "hauled": a suitcase is dragged
 through airports on tired wheels, and the verb itself
-sounds exhausted before the verdict lands.
+sounds exhausted before the verdict lands. Against the
+runner-up, that matters: "sat on" is a single humiliation
+at packing time, while "dragged" stretches the grievance
+across the whole trip -- every mile of it pointless, which
+is why the hotel wall can close the line so flatly.
 
 Runner-up (78 chars):
 "Pack the fridge magnets first next time; I am done being
@@ -54,7 +58,10 @@ def main() -> None:
     text = LINE
     assert 1 <= len(text) <= 160, "entry must be 1-160 characters"
     assert text.strip(), "entry must not be only white space"
-    assert "\n" not in text, "entry must be a single line"
+    assert text == text.strip(), "entry must not be padded with whitespace"
+    assert "\n" not in text and "\r" not in text, (
+        "entry must be a single line with no newline or carriage return"
+    )
     data = text.encode("utf-8")
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
     with open(OUT_PATH, "wb") as f:
